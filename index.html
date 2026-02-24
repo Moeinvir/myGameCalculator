@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>SetPoint - Web</title>
+</head>
+
+<body>
+    <form action="" class="formMain" id="formMain">
+        <div class="inputItem">
+            <label for="TeamNumber">Team Number :</label>
+            <select name="TeamNumber" id="TeamNumber" class="teamStyle">
+                <option value="1">1 Vs 1</option>
+                <option value="2">2 Vs 2</option>
+                <option value="3">3 Vs 3</option>
+                <option value="4">4 Vs 4</option>
+                <option value="5">5 Vs 5</option>
+                <option value="6">6 Vs 6</option>
+            </select>
+        </div>
+        <div class="inputItem">
+            <label for="TeamPost">Post :</label>
+            <select name="TeamPost" id="TeamPost" class="teamStyle">
+                <option value="">--- Set Post ---</option>
+                <option value="spiker">Spiker / Setter</option>
+                <option value="libero">Libero</option>
+            </select>
+        </div>
+        <div class="inputAlls" id="inputAlls">
+            
+        </div>
+        <button type="submit" id="calculate">Calculate</button>
+        
+    </form>
+    <script src="./script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,69 @@
+@font-face {
+  font-family: xavir;
+  src: url(./xavier/Xavier.ttf);
+}
+* {
+  box-sizing: border-box;
+  font-family: xavir, sans-serif;
+}
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.formMain {
+  background-color: #e0e0e0;
+  width: 500px;
+  max-width: 80%;
+  aspect-ratio: 1/1;
+  box-shadow: 0px 0px 15px 1px #000;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding-block: 20px;
+  transition-duration: 1s;
+}
+.formMain:hover {
+  /* transform: scale(1.125); */
+  box-shadow: 0px 0px 15px 2.25px #000;
+}
+.inputItem{
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.teamStyle {
+  width: 50%;
+  height: 25px;
+  text-align: center;
+  background-color: #4cb143;
+  border-radius: 5px;
+  border: 1px solid #14470f;
+  margin-bottom: 8px;
+}
+.inputItem .inputStyle{
+  height: 25px;
+  width: 50%;
+  border: 1px solid #14470f;
+  border-radius: 4px;
+}
+.inputItem .inputStyle:focus{
+  outline: 1px solid #4cb143;
+}
+.inputAlls {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 2.5rem;
+  gap: 8px;
+}
+
+button{
+  margin-top: 2.5rem;
+}
